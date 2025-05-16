@@ -69,17 +69,15 @@ docker ps  #- 起動中のコンテナはないはず。
 
 ## python のテスト実行
 
-貼付の map_brank.py を python 実行する。3つのマシンでいったりきたりするのでややこしい。
+坂本のテスト用描画スクリプト map_brank.py を python 実行する手順。
 
-1. Windowsでファイルを保存
-2. Debianで Windows領域 /mnt/c/Users/... から ~/sandbox/ にファイルをコピー
-3. Dockerコンテナ内で
+1. Windowsで上記のPythonスクリプトをフォルダ Linux/Debian/home/[ユーザー名]/sandbox/ に保存する
+2. Dockerコンテナ内で
 ```bash
 cd sandbox
 python map_brank.py
 ```
-4. Debianで ~/sandbox/temp.png を Windows領域にコピー
-5. Windows で図ファイルを見る
+3. Windows で上記のフォルダ内に作成された図ファイル temp.png を見る
 
 終わったら、Dockerコンテナを終了するか、Docker Desktop自体を終了する(右下のアイコンから「quit...」)。
 
