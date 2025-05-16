@@ -1,5 +1,3 @@
-# GitHub
-
 Gitリポジトリを共有する [GitHub](https://github.com/) のメモ。まずはアカウント登録してください。
 
 ## SSHキー登録
