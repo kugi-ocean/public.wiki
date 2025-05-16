@@ -10,10 +10,19 @@ wsl --install
 wsl --install -d Debian  # Debian ディストリビューションを使いたい場合
 ```
 
-#### 失敗した場合
+### 失敗した場合
 
 「wsl : 用語 'wsl' は、コマンドレット、関数...」となってインストールできない場合は以下の手順を試してください。
 
 1. 「Windowsの機能の有効化または無効化」で「Linux 用 Windows サブシステム」をチェックして有効化する
 2. \C:\Windows\System32\ にいって、「wsl」をダブルクリックで実行する
-3. wsl --install -d Debian
+3. `wsl --install -d Debian`
+
+## Debian の初期設定
+
+Windowsアプリから「Debian」を起動。ユーザー名とPWを適当に設定する。その後で
+```bash
+sudo apt update
+sudo apt upgrade -y
+sudo apt install git emacs  #- git と emacs をインストールしたいとき
+```
