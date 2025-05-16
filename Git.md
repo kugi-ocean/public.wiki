@@ -2,8 +2,8 @@
 
 初期設定
 
-* git config --global user.name
-* git config --global user.email
+* `git config --global user.name`
+* `git config --global user.email`
 
 初めてのコミット
 
