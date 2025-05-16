@@ -11,7 +11,6 @@ Windows PCで以下の作業を行えるようにするためのセットアッ�
 
 ## 作業
 
-* [[GitHub]]
-* [[wsl]] + Debian
-* [[Docker]]
-  - 環境が設定済みのDockerイメージ
+1. [[wsl]] + Debian
+2. [[GitHub]]
+3. [[Docker]] - Python, fortran環境が設定済みのDockerイメージを作る
