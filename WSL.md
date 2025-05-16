@@ -1,6 +1,4 @@
-# WSL (Windows Subsystem for Linux)
-
-Windows 上で Linux 環境を作る [WSL](https://learn.microsoft.com/ja-jp/windows/wsl/install) についてのメモです。
+Windows 上で Linux 環境を作る [WSL (Windows Subsystem for Linux)](https://learn.microsoft.com/ja-jp/windows/wsl/install) についてのメモです。
 
 ## インストール
 
