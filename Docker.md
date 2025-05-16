@@ -1,5 +1,3 @@
-# Docker
-
 マシン上に仮想環境を作る Docker のメモです。今のところ Windows + [[WSL]] を前提にしています。
 
 ## Docker Desktop のインストール
