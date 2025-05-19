@@ -1,4 +1,4 @@
-Windows PCで以下の作業を行えるようにするためのセットアップ作業のメモ。
+Windows PC に Docker というコンテナ仮想化ツールを用いて、以下の作業を行えるようにするためのセットアップ作業のメモ。
 
 * Pythonによるデータ解析と描画
 * 海洋モデル[[MRI.COM|https://mri-ocean.github.io/mricom/]]の簡易モデルのコンパイルと実行
