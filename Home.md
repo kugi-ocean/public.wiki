@@ -7,3 +7,4 @@ Welcome to the public wiki!
 * [[Docker]]
 * [[Git]]
 * [[GitHub]]
+* [[Windows関連|win_app]] - Latex
