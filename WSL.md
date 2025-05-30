@@ -24,3 +24,10 @@ sudo apt update
 sudo apt upgrade -y
 sudo apt install git emacs  #- git と emacs をインストールしたいとき
 ```
+
+## wsl の設定
+
+wslアプリのタブ右の「+」から「設定」を選ぶことで、環境を設定できる。例えば
+
+* Debian → テキスト配色を「One Half Dark」、見分けがつかないテキストの明るさを自動的に調整をオン
+* emacs のキーバインドに衝突しないように、ショートカット「Ctrl+v でペースト」を外す
