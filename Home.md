@@ -1,6 +1,6 @@
-Welcome to the public wiki!
+京都大学 海洋物理学研究室の Wiki。研究室内用の情報をまとめていますが、インターネットに公開されていることに注意してください。
 
-## 計算機関連
+## 計算機
 
 * [[WindowsPCのセットアップ|pc_setup]]
 * [[wsl]]
@@ -8,3 +8,8 @@ Welcome to the public wiki!
 * [[Git]]
 * [[GitHub]]
 * [[Windows関連|win_app]] - Latex
+
+## データ
+
+* [[MOVE-JPN|move_jpn]] - 気象庁現業の海洋モデル・データ同化システム
+* [[HIMSST|sst]]
