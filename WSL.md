@@ -23,6 +23,7 @@ Windowsアプリから「Debian」を起動。ユーザー名とPWを適当に�
 sudo apt update
 sudo apt upgrade -y
 sudo apt install git emacs  #- git と emacs をインストールしたいとき
+sudo apt install fonts-noto-cjk  #- emacs で日本語表記
 ```
 
 ## wsl の設定
