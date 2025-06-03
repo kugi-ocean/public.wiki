@@ -18,7 +18,7 @@ wsl --install -d Debian  # Debian ディストリビューションを使いた�
 
 ## Debian の初期設定
 
-Windowsアプリから「Debian」を起動。ユーザー名とPWを適当に設定する。その後で
+Windowsアプリから「Debian」を起動。ユーザー名とパスワードを適当に設定する。その後で
 ```bash
 sudo apt update
 sudo apt upgrade -y
