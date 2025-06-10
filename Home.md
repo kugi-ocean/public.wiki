@@ -12,4 +12,4 @@
 ## データ
 
 * [[MOVE-JPN|move_jpn]] - 気象庁現業の海洋モデル・データ同化システム
-* [[HIMSST|sst]]
+* [[HIMSST, MGDSST|sst]]
