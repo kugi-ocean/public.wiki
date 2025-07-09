@@ -1,7 +1,17 @@
 気象庁の海洋モデル・データ同化システムである [日本沿岸海況監視予測システム](https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/knowledge/move_jpn/index.html) の出力データ「MOVE-JPN」。
 
-* 許諾 - 研究室内で利用可（2025/04/21）
+* 許諾 - 気象庁から取得。研究室内で利用可（2025/04/21）
 * 物理要素 - TSuv, SSH
 * 期間 - 2020/10/27 - 2025/03/10 (日別)
+  * 水温は月別もあり
 * 場所 - 坂本の外付けハードディスク /netCDF/JPN/
 * フォーマット - netCDF (元の grib2 から変換)
+
+同じシステムを用いて過去再解析を行った [MOVE/MRI.COM-JPN Dataset](https://search.diasjp.net/ja/dataset/MOVEJPN_MRI_2020) のデータ。
+
+* 許諾 - 気象研から取得。研究室内で利用可（2025/06）
+* 物理要素 - TSuv, SSHなど
+* 期間 - 2008/01/01 - 2019/12/31 (日別)
+  * 水温は月別、月別気候値もあり
+* 場所 - 坂本の外付けハードディスク /JPN20-assim/
+* フォーマット - netCDF (元の grads から変換)
