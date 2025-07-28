@@ -3,8 +3,8 @@
 * 許諾 - 研究目的であれば利用可。
 * 取得 - [DIAS](https://data.diasjp.net/dl/storages/bulkFiles/dataset:645) の Hist/Monthly/fcst_phy2m125 から（2025/07）
 * 物理要素 - 海面フラックス
-  - LHTFL_surface - 潜熱（正味）
-  - SHTFL_surface - 顕熱（正味）
+  - LHTFL_surface - 潜熱（正味、上向き正）
+  - SHTFL_surface - 顕熱（正味、上向き正）
   - DSWRF_surface - 下向き短波
   - USWRF_surface - 上向き短波
   - DLWRF_surface - 下向き長波
