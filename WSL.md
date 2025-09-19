@@ -2,7 +2,7 @@ Windows 上で Linux 環境を作る [WSL (Windows Subsystem for Linux)](https:/
 
 ## インストール
 
-Windows で PowerShell を管理者権限で起動し、
+Windows で PowerShell (「x86」がついてないもの) を管理者権限で起動し、
 ```powershell
 wsl --install
 wsl --install -d Debian  # Debian ディストリビューションを使いたい場合
