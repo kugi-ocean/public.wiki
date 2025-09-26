@@ -4,6 +4,7 @@
 
 * [[WindowsPCのセットアップ|pc_setup]]
 * [[wsl]]
+* [[Python]]
 * [[Docker]]
 * [[Git]]
 * [[GitHub]]
