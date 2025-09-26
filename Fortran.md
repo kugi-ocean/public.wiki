@@ -5,3 +5,7 @@ Fortran の環境設定のメモです。今のところ Windows + [[WSL]] を�
 * [[WSL]] で Debian をインストール
 
 ## gfortran のインストール
+
+```bash
+sudo apt install gfortran
+```
