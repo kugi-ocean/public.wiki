@@ -27,6 +27,8 @@ sudo apt install git emacs  #- git と emacs をインストールしたいと�
 sudo apt install fonts-noto-cjk  #- emacs で日本語表記
 ```
 
+`> emacs &` で、新しいウィンドウでemacsが立ち上がる。(X-windowは自動で入ってるらしい。)
+
 ## wsl の設定
 
 wslアプリのタブ右の「+」から「設定」を選ぶことで、環境を設定できる。例えば
