@@ -13,6 +13,22 @@ python3 -m venv venv  #- pip を使うには venv が必須らしい
 . venv/bin/activate
 pip install --upgrade pip
 pip install numpy pandas matplotlib ipython gsw
+ipython  #- ipython環境に入る
+>        #- ctrl+d で抜ける
 deactivate
 ```
 
+## サンプルコードの実行
+
+ダウンロードして ipython で実行する。
+
+* https://github.com/mokkei1978/mytool/blob/master/python/plot/scatter.py
+
+```bash
+wget https://raw.githubusercontent.com/mokkei1978/mytool/refs/heads/master/python/plot/scatter.py
+. venv/bin/activate
+ipython
+> %run scatter.py
+> ctrl+d
+deactivate
+```
