@@ -9,6 +9,7 @@
 * [[Docker]]
 * [[Git]]
 * [[GitHub]]
+* [[VSCode]]
 * [[Windows関連|win_app]] - Latex
 
 ## データ
