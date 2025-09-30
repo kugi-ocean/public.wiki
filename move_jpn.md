@@ -4,8 +4,9 @@
 * 物理要素 - TSuv, SSH
 * 期間 - 2020/10/27 - 2025/03/10 (日別)
   * 水温は月別もあり
-* 場所 - 坂本の外付けハードディスク /netCDF/JPN/
+* 場所 - stolen:/data01/sakamoto/JPN/
 * フォーマット - netCDF (元の grib2 から変換)
+* NP01 のデータ(grib2)は坂本のHDDにあり
 
 同じシステムを用いて過去再解析を行った [MOVE/MRI.COM-JPN Dataset](https://search.diasjp.net/ja/dataset/MOVEJPN_MRI_2020) のデータ。
 
