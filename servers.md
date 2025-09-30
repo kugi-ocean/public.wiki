@@ -2,11 +2,11 @@
 
 ## stolen
 
-* IPアドレス:  10.226.73.122 (研究室内のみアクセス可)
-* Xeon CPU E5-1630 v3, 4コア
-* ディスク: /data01, /data02 (自分のユーザー名でディレクトリを作成して使ってください)
-* アプリ https://github.com/mokkei1978/mxe-docker/blob/master/base/Dockerfile に記載のものがインストール済み
-* Python は各自で venv の設定と、ライブラリのインストールが必要（pipはvenv上でしか動かないらしい）
+* IPアドレス - 10.226.73.122 (研究室内のみアクセス可)
+* CPU - Xeon E5-1630 v3, 4コア
+* ディスク - /data01, /data02 (自分のユーザー名でディレクトリを作成して使ってください)
+* アプリ - https://github.com/mokkei1978/mxe-docker/blob/master/base/Dockerfile に記載のものがインストール済み
+* Python - 各自で venv の設定とライブラリのインストールが必要（pipはvenv上でしか動かないらしい）
 ```bash
 python3 -m venv venv
 . venv/bin/activate
