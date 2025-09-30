@@ -3,6 +3,7 @@
 ## 計算機
 
 * [[WindowsPCのセットアップ|pc_setup]]
+* [[研究室サーバー|servers]]
 * [[wsl]]
 * [[Fortran]]
 * [[Python]]
