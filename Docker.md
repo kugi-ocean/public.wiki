@@ -21,8 +21,7 @@ docker images
 
 参考
 * https://docs.docker.com/desktop/features/wsl/
-* https://zenn.dev/botamotch/scraps/43f6b5e560137f
-
+* https://zenn.dev/botamotch/scraps/43f6b5e560137f - 権限がない、とエラーが出る場合
 
 ## 作業用 Docker イメージの作成
 
