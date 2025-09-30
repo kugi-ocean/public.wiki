@@ -11,4 +11,4 @@ cat .ssh/id_rsa.pub  #- 表示される文字列をメモ帳などにコピー�
 ```
 2. https://github.com/ にアクセス
 3. 右上のアイコンから「Settings」→「SSH and GPG keys」→「New SSH key」をクリックする
-4. Titleは適当に入力、Keyに先ほどコピーした文字列を入力して「Add SSH key」をクリックする
+4. Titleはローカルのマシン名を適当に入力、Keyに先ほどコピーした文字列を入力して「Add SSH key」をクリックする
