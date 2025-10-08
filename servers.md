@@ -20,3 +20,16 @@ pip install --upgrade pip
 pip install numpy pandas matplotlib scipy f90nml numba cmocean ipython xarray cf-python "dask[complete]" docopt xgrads cartopy shapely
 ```
 
+### RAID管理
+
+RAIDはブラウザで管理ページにアクセスして制御する。
+
+* アンフォーマット
+  1. Delete Volume Set
+  2. Delete Raid Set
+  3. Restart Controler
+* RAIDの初期化
+  1. Hot Spareの設定 (「Dedicated to Enclosure」)
+  2. Create Raid Set (すべてのディスクにチェックを入れて)
+  3. Create Volume Set (「Greater 2TB...」の項目を「64 bit LBA」にして)
+  4. Restart Controler
