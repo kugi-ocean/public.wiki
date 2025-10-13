@@ -1,6 +1,8 @@
 課題演習後期の資料
 
-## Fortran, Python のサンプルコード
+## 初回（海洋共通）
+
+Fortran, Python のサンプルコード
 
 ```bash
 wget https://raw.githubusercontent.com/mokkei1978/mytool/refs/heads/master/frt/anl/A.dat
@@ -12,4 +14,11 @@ wget https://raw.githubusercontent.com/mokkei1978/mytool/refs/heads/master/frt/a
 wget https://raw.githubusercontent.com/mokkei1978/mytool/refs/heads/master/python/anl/DBtemp.dat
 wget https://raw.githubusercontent.com/mokkei1978/mytool/refs/heads/master/python/anl/density.py
 wget https://raw.githubusercontent.com/mokkei1978/mytool/refs/heads/master/python/anl/temperature_draw.py
+```
+
+## 力学演習
+
+```bash
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex1/ex1_sample.f90
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex1/ex1_sample.py
 ```
