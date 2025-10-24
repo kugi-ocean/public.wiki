@@ -15,7 +15,7 @@
 
 ## データ
 
-* [[MOVE-JPN|move_jpn]] - 気象庁現業の海洋モデル・データ同化システム、過去再解析もあり
+* [[MOVE-JPN / JPN20-assim|move_jpn]] - 気象庁現業の海洋モデル・データ同化システム「MOVE-JPN」、過去再解析もあり
 * [[HIMSST, MGDSST|sst]] - 気象庁の海面水温解析
 * [[JRA-3Q|jra3q]] - 気象庁の大気再解析
 
