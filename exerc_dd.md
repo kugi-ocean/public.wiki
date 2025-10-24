@@ -21,4 +21,7 @@ wget https://raw.githubusercontent.com/mokkei1978/mytool/refs/heads/master/pytho
 ```bash
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex1/ex1_sample.f90
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex1/ex1_sample.py
+
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex2/ex2_sample.f90
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex2/ex2.py
 ```
