@@ -11,7 +11,7 @@
 * [[Git]]
 * [[GitHub]]
 * [[VSCode]]
-* [[Windows関連|win_app]] - Latex
+* [[Windows関連|win_app]] - Latex, WinSCP
 
 ## データ
 
