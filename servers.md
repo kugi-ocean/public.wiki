@@ -19,6 +19,7 @@ python3 -m venv venv
 pip install --upgrade pip
 pip install numpy pandas matplotlib scipy f90nml numba cmocean ipython xarray cf-python "dask[complete]" docopt xgrads cartopy shapely
 ```
+* ファイル転送は Windows なら[[WinSCP|win_app]]などを使う
 
 ### RAID管理
 
