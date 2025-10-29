@@ -15,7 +15,8 @@ sudo apt install gfortran
 ### オプション
 
 * `-O3` - 高速化（結果は僅かに変わる）
-* `-g -ffpe-trap=invalid,zero,overflow -fbacktrace` - NaNの検出など実行時デバッグ
+* `-g -ffpe-trap=invalid,zero,overflow -fbacktrace` - NaNの検出など実行時デバッグ。参考: https://morita.gitlab.io/fortran_basic/03a10_fortran.html
+* `-fbounds-check` - 実行時に配列の境界チェック（定義した範囲外の要素を参照すると止める）
 
 以下のようにコンパイルする。
 ```bash
