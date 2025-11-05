@@ -22,3 +22,10 @@ sudo apt install gfortran
 ```bash
 gfortran [オプション] [ソースコードファイル]
 ```
+
+### 並列実行
+
+* MPI並列で実行する `mpirun -np [並列数] [実行バイナリ]`
+* スレッド並列 - `export OPM_NUM_THREADS=[並列数]` と環境変数を設定してから実行バイナリを動作する
+* MPI並列 x スレッド並列の並列数が、マシンのコア数を超えないようにする。
+
