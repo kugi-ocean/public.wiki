@@ -20,6 +20,17 @@ pip install --upgrade pip
 pip install numpy pandas matplotlib scipy f90nml numba cmocean ipython xarray cf-python "dask[complete]" docopt xgrads cartopy shapely
 ```
 * ファイル転送は Windows なら[[WinSCP|win_app]]などを使う
+* ジョブスケジューラ - OpenPBS
+3MPI並列のジョブであれば、以下のようなジョブ投げスクリプト submit.sh を作成し、`qsub submit.sh` で投げる
+```bash
+#!/bin/bash
+#PBS -l select=1:ncpus=3:mpiprocs=3
+set -e
+cd ${PBS_O_WORKDIR}
+mpirun ./ogcm
+exit 0
+```
+その他のコマンド: `qstat` - ジョブの実行状況 `qdel` - ジョブの削除
 
 ### RAID管理
 
@@ -34,3 +45,4 @@ RAIDはブラウザで管理ページにアクセスして制御する。
   2. Create Raid Set (すべてのディスクにチェックを入れて)
   3. Create Volume Set (「Greater 2TB...」の項目を「64 bit LBA」にして)
   4. Restart Controler
+
