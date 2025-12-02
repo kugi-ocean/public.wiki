@@ -21,7 +21,9 @@ pip install numpy pandas matplotlib scipy f90nml numba cmocean ipython xarray cf
 ```
 * ファイル転送は Windows なら[[WinSCP|win_app]]などを使う
 * ジョブスケジューラ - OpenPBS
-3MPI並列のジョブであれば、以下のようなジョブ投げスクリプト submit.sh を作成し、`qsub submit.sh` で投げる
+  + 3MPI並列のジョブであれば、下のようなスクリプト submit.sh を作成し、`qsub submit.sh` で投げる
+  + `qstat` - ジョブの実行状況
+  + `qdel` - ジョブの削除
 ```bash
 #!/bin/bash
 #PBS -l select=1:ncpus=3:mpiprocs=3
@@ -30,7 +32,6 @@ cd ${PBS_O_WORKDIR}
 mpirun ./ogcm
 exit 0
 ```
-その他のコマンド: `qstat` - ジョブの実行状況 `qdel` - ジョブの削除
 
 ### RAID管理
 
