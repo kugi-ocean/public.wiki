@@ -45,5 +45,6 @@ RAIDはブラウザで管理ページにアクセスして制御する。
   1. Hot Spareの設定 (「Dedicated to Enclosure」)
   2. Create Raid Set (すべてのディスクにチェックを入れて)
   3. Create Volume Set (「Greater 2TB...」の項目を「64 bit LBA」にして)
+  4. RAID Set Hierarchy でVolume StateがInitializingなのを確認する。作業が終わるまで待つ
   4. Restart Controler
 
