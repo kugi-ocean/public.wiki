@@ -7,6 +7,7 @@
 ## stolen
 
 * IPアドレス - 10.226.73.122
+* アカウント - kugiメールアドレスのユーザー名
 * サーバー - ConcurrentSystems TS2R1 https://www.concurrent.co.jp/products/intel/ts2.html
 * CPU - Xeon E5-1630 v3, 4コア
 * ディスク (自分のユーザー名でディレクトリを作成して使ってください)
