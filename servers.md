@@ -51,5 +51,5 @@ RAIDはブラウザで管理ページ(URLは本体ディスプレイに表示)�
   2. Create Raid Set (すべてのディスクにチェックを入れて)
   3. Create Volume Set (「Greater 2TB...」の項目を「64 bit LBA」にして)
   4. RAID Set Hierarchy でVolume StateがInitializingなのを確認する。作業は1日ほどかかる
-  4. Restart Controler
+  5. Restart Controler → サーバーの再起動？
 
