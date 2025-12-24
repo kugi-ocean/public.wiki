@@ -1,7 +1,7 @@
-気象庁の大気再解析データ [JRA-3Q](https://search.diasjp.net/ja/dataset/JRA3Q) 。
+気象庁の大気再解析データ [JRA-3Q](https://www.data.jma.go.jp/jra/html/) 。
 
 * 許諾 - 研究目的であれば利用可。
-* 取得 - 上記ホームページの「ファイルダウンロード」([DIAS](https://www.data.jma.go.jp/jra/html/)) の Hist/Monthly/fcst_phy2m125 から（2025/07）
+* 取得 - [DIASホームページ](https://search.diasjp.net/ja/dataset/JRA3Q)の「ファイルダウンロード」 の Hist/Monthly/fcst_phy2m125 から（2025/07）
 * 物理要素 - 海面フラックス
   - LHTFL_surface - 潜熱（正味、上向き正）
   - SHTFL_surface - 顕熱（正味、上向き正）
