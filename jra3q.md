@@ -10,7 +10,9 @@
   - DLWRF_surface - 下向き長波
   - ULWRF_surface - 上向き長波
   - 運動量、水もあり
-* 期間 - 1948/01 - 2024/12 (月別)
-  * 日別も取得できるが未処理
-* 場所 - stolen:/data01/sakamoto/jra3q/month/
+* 期間
+  - 月別 - 1948/01 - 2024/12
+  - 日別 - 2022-2024
+  - 時別 - 2022-2024
+* 場所 - stolen:/data01/sakamoto/jra3q/
 * フォーマット - netCDF (元の grib2 から変換)
