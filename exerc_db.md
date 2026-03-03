@@ -1,1 +1,10 @@
 課題演習前期 DB
+
+
+## リンク
+
+* [京都大学：教育用PC端末サービス上の仮想端末サービスについて](https://www.iimc.kyoto-u.ac.jp/ja/services/ecs/education/virtual-terminal/)
+* [Linuxについて(慶應大学のページ)](https://www.sfc.itc.keio.ac.jp/ja/com_manuals_linux_guide.html)
+* [VSCodeの編集の基礎(VSCodeのページ)](https://code.visualstudio.com/docs/editing/codebasics)
+* [Pythonについて(三宅雄紀さんのページ)](https://kyotogeopython.zawawahoge.com/)
+* [Fortran90 について(冨田先生のページ)](http://www7b.biglobe.ne.jp/~fortran/education/fortran90/sec0.html)
