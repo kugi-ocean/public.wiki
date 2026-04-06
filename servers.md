@@ -14,7 +14,8 @@
   - /data01 (73TB) - メイン
   - /data02 (55TB) - バックアップ用。2026年中にフォーマットするかも。
 * アプリ - https://github.com/mokkei1978/mxe-docker/blob/master/base/Dockerfile に記載のものがインストール済み
-  - gfortan - MRI.COM, netCDF, MPI の動作を確認
+  - gfortan - MRI.COM, netCDF (+Zstd), MPI の動作を確認
+  - netCDF - Zstd対応済み (pip install hdf5plugin で取得した libh5zstd.so を /usr/local/hdf5/lib/plugin/ にコピー)
   - Docker
   - OpenPBS (下参照)
 * Python - 各自で venv の設定とライブラリのインストールが必要（pipはvenv上でしか動かないらしい）
