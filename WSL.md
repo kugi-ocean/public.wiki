@@ -35,3 +35,14 @@ wslアプリのタブ右の「+」から「設定」を選ぶことで、環境�
 
 * Debian → テキスト配色を「One Half Dark」、見分けがつかないテキストの明るさを自動的に調整をオン
 * emacs のキーバインドに衝突しないように、ショートカット「Ctrl+v でペースト」を外す
+
+## wsl のトラブル
+
+### データファイルがPCのディスクを圧迫する
+
+```
+wsl --list --verbose
+wsl --unregister [怪しいやつ]  # 消したシステムの再インストールが必要
+```
+参考: https://qiita.com/sarisia/items/5c53c078ab30eb26bc3b1. 
+
