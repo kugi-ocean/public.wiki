@@ -1,7 +1,9 @@
 課題演習前期 DB
 
+## サンプル・プログラム
 
-## リンク
+
+## 参考情報
 
 * [京都大学：教育用PC端末サービス上の仮想端末サービスについて](https://www.iimc.kyoto-u.ac.jp/ja/services/ecs/education/virtual-terminal/)
 * [Linuxについて(慶應大学のページ)](https://www.sfc.itc.keio.ac.jp/ja/com_manuals_linux_guide.html)
