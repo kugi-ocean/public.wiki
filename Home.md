@@ -12,6 +12,7 @@
 * [[GitHub]]
 * [[VSCode]]
 * [[Windows関連|win_app]] - Latex, WinSCP
+* [[プリンタ|printer]]
 
 ## データ
 
