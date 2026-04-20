@@ -1,7 +1,10 @@
 課題演習前期 DB「数値計算」
 
 ## サンプル・プログラム
-
+```bash
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/write.f90
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/read.py
+```
 
 ## 参考情報
 
