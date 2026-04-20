@@ -1,9 +1,26 @@
 課題演習前期 DB「数値計算」
 
 ## サンプル・プログラム
+
+### 課題2
+
 ```bash
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/write.f90
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/read.py
+```
+
+### 課題3
+
+```bash
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/ode.f90
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/ode-plot.py
+```
+### 課題4
+
+```bash
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/buoyancy.f90
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/buoyancy-anime.py
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/buoyancy-plot.py
 ```
 
 ## 参考情報
