@@ -5,6 +5,10 @@
 * [[WindowsPCのセットアップ|pc_setup]]
 * [[研究室サーバー|servers]]
 * [[京大スパコン|kudpc]]
+* [[プリンタ|printer]]
+
+## ソフトウェア
+
 * [[wsl]]
 * [[Fortran]]
 * [[Python]]
@@ -13,7 +17,6 @@
 * [[GitHub]]
 * [[VSCode]]
 * [[Windows関連|win_app]] - Latex, WinSCP
-* [[プリンタ|printer]]
 
 ## データ
 
