@@ -4,6 +4,7 @@
 
 * [[WindowsPCのセットアップ|pc_setup]]
 * [[研究室サーバー|servers]]
+* [[京大スパコン|kudpc]]
 * [[wsl]]
 * [[Fortran]]
 * [[Python]]
