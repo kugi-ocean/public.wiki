@@ -22,7 +22,7 @@ cat .ssh/id_rsa.pub  #- 表示される文字列（公開鍵）をメモ帳な�
 1. `ssh-keygen -f [ファイル名]` でファイルを指定して鍵を作る
 2. 秘密鍵、公開鍵を .ssh/ に置く
 3. 上と同じように公開鍵を GitHub に登録する
-4. SSH config を設定する。以下のような`.ssh/config`を作り、`chmod 700`しておく。
+4. ローカルのマシンでSSH config を設定する。以下のような`.ssh/config`を作り、`chmod 700`しておく。
 ```
 Host github.com
     IdentityFile ~/.ssh/[秘密鍵]
