@@ -31,6 +31,12 @@ wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/sym_instability-anime.py
 ```
 
+### 課題6
+
+```bash
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/shallow-anime.py
+```
+
 ## 参考情報
 
 * [京都大学：教育用PC端末サービス上の仮想端末サービスについて](https://www.iimc.kyoto-u.ac.jp/ja/services/ecs/education/virtual-terminal/)
