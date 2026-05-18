@@ -7,7 +7,7 @@ Windows で PowerShell (「x86」がついてないもの) を管理者権限で
 wsl --install
 ```
 
-その後、PCを再起動してから、Windows Store で例えば「Debian」をインストールする。
+その後、PCを再起動してから、Microsoft Store で例えば「Debian」をインストールする。
 
 ### 失敗した場合
 
@@ -27,7 +27,7 @@ sudo apt install git emacs  #- git と emacs をインストールしたいと�
 sudo apt install fonts-noto-cjk  #- emacs で日本語表記
 ```
 
-`> emacs &` で、新しいウィンドウでemacsが立ち上がる。(X-windowは自動で入ってるらしい。)
+`> emacs &` で、新しいウィンドウでemacsが立ち上がる。(X-windowは自動で入ってるらしい。) ウィンドウが画面に現れない場合、PCを再起動して実行するとうまくいくかもしれない。
 
 ## wsl の設定
 
