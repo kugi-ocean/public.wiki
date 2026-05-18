@@ -20,6 +20,7 @@
   - OpenPBS (下参照)
 * Python - 各自で venv の設定とライブラリのインストールが必要（pipはvenv上でしか動かないらしい）
 ```bash
+cd  # ホームディレクトリに移動
 python3 -m venv venv
 . venv/bin/activate
 pip install --upgrade pip
