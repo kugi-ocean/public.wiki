@@ -26,8 +26,8 @@ wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc
 ### 課題5
 
 ```bash
-wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/inertial_oscillation-plot.py
-wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/inertial_oscillation-traj.py
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/inertial-plot.py
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/inertial-anime.py
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/sym_instability-anime.py
 ```
 
