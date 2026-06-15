@@ -34,7 +34,7 @@ wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc
 ### 課題6
 
 ```bash
-wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/shallow-anime.py
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_db1/shallow1d-anime.py
 ```
 
 ### 課題7
