@@ -4,9 +4,13 @@ Windows + [[WSL]] での環境設定
 --------
 
 1. [VSCode公式ページ](https://code.visualstudio.com/)から、**Windows版**をダウンロード・インストール
-2. **WSL**から `code` でVSCodeを起動する
-3. 左下隅の ボタンからリモート接続で「WSLへの接続」を選択
-4. 左上隅の三本線からファイル＞フォルダを開く でWSLのユーザーディレクトリを開く
+2. **WSL**からコードが置かれているディレクトリに移動したあとで、 `code .` でVSCodeを起動する
+3. 一度 wsl のディレクトリを開けば、あとは Windows の VSCode を直接に開いて良い
+
+Windows で開いた VSCode から wslのディレクトリを開く方法
+
+1. 左下隅の「><」ボタンからリモート接続で「Connect to WSL」を選択
+2. 左上隅の「File」→「Open Folder」でWSLのディレクトリを開く
 
 研究室サーバーへの接続
 --------
