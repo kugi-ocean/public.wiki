@@ -10,9 +10,10 @@
 * アカウント - kugiメールアドレスのユーザー名
 * サーバー - ConcurrentSystems TS2R2 https://www.concurrent.co.jp/products/intel/ts2.html
 * CPU - Xeon E5-1630 v3, 4コア
-* ディスク (自分のユーザー名でディレクトリを作成して使ってください)
+* RAID (自分のユーザー名でディレクトリを作成して使ってください)
   - /data01 (73TB) - メイン
   - /data02 (55TB) - バックアップ用。2026年中にフォーマットするかも。
+* 端子 - Mini SAS 26ピン x2 (1つはRAIDに接続)
 * アプリ - https://github.com/mokkei1978/mxe-docker/blob/master/base/Dockerfile に記載のものがインストール済み
   - gfortan - MRI.COM, netCDF (+Zstd), MPI の動作を確認
   - netCDF - Zstd対応済み (pip install hdf5plugin で取得した libh5zstd.so を /usr/local/hdf5/lib/plugin/ にコピー)
