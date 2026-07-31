@@ -40,6 +40,14 @@ cd ${PBS_O_WORKDIR}
 mpirun ./ogcm
 exit 0
 ```
+* LTO8テープドライブ
+   + テープ(1本12TB、2万円ほど)は坂本まで相談
+   + 操作（より詳細なオプションあり）
+      1. `tar -cvf /dev/st0 [ディレクトリ]` 書き込み
+      1. `mt -f /dev/st0 rewind` 巻き戻し
+      1. `tar -tvf /dev/st0` ファイルのリスト表示
+      1. `tar -xvf /dev/st0` 出力
+      1. `mt -f /dev/st0 offline` 取り出し
 
 ### RAID 管理者用メモ
 
