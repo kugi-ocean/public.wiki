@@ -6,15 +6,29 @@
 * アカウント - kugiメールアドレスのユーザー名
 * サーバー - ConcurrentSystems TS2R2 https://www.concurrent.co.jp/products/intel/ts2.html
 * CPU - Xeon E5-1630 v3, 4コア
+* 端子 - Mini SAS 26ピン x2 (1つはRAIDに接続)
+
+## ディスク
+
 * RAID (自分のユーザー名でディレクトリを作成して使ってください)
   - /data01 (73TB) - メイン
   - /data02 (55TB) - バックアップ用。2026年中にフォーマットするかも。
-* 端子 - Mini SAS 26ピン x2 (1つはRAIDに接続)
-* アプリ - https://github.com/mokkei1978/mxe-docker/blob/master/base/Dockerfile に記載のものがインストール済み
+* LTO8テープドライブ
+   + テープ(1本12TB、2万円ほど)は坂本まで相談
+   + 操作（より詳細なオプションあり）
+      1. `tar -cvf /dev/st0 [ディレクトリ]` 書き込み
+      1. `mt -f /dev/st0 rewind` 巻き戻し
+      1. `tar -tvf /dev/st0` ファイルのリスト表示
+      1. `tar -xvf /dev/st0` 出力
+      1. `mt -f /dev/st0 offline` 取り出し
+
+## アプリ
+
+* インストール済み
   - gfortan - MRI.COM, netCDF (+Zstd), MPI の動作を確認
   - netCDF - Zstd対応済み (pip install hdf5plugin で取得した libh5zstd.so を /usr/local/hdf5/lib/plugin/ にコピー)
   - Docker
-  - OpenPBS (下参照)
+  - https://github.com/mokkei1978/mxe-docker/blob/master/base/Dockerfile に記載のもの
 * Python - 各自で venv の設定とライブラリのインストールが必要（pipはvenv上でしか動かないらしい）
 ```bash
 cd  # ホームディレクトリに移動
@@ -36,14 +50,6 @@ cd ${PBS_O_WORKDIR}
 mpirun ./ogcm
 exit 0
 ```
-* LTO8テープドライブ
-   + テープ(1本12TB、2万円ほど)は坂本まで相談
-   + 操作（より詳細なオプションあり）
-      1. `tar -cvf /dev/st0 [ディレクトリ]` 書き込み
-      1. `mt -f /dev/st0 rewind` 巻き戻し
-      1. `tar -tvf /dev/st0` ファイルのリスト表示
-      1. `tar -xvf /dev/st0` 出力
-      1. `mt -f /dev/st0 offline` 取り出し
 
 ## 管理者用メモ
 
