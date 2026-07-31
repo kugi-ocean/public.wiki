@@ -56,3 +56,27 @@ RAIDはブラウザで管理ページ(URLは本体ディスプレイに表示)�
   4. RAID Set Hierarchy でVolume StateがInitializingなのを確認する。作業は1日ほどかかる
   5. Restart Controler → サーバーの再起動？
 
+### LTOデープドライブ管理者用メモ
+
+インストール手順
+
+1. 接続する
+   1. サーバーを停止
+   1. LTO tape driveを接続
+   1. LTO tape driveの電源を入れる。緑に点灯することを確認
+   1. サーバーを起動
+1. 接続を確認する
+   1. `sudo lsscsi`で接続を確認する (なければインストール)
+   1. `ls -l /dev/st0` でmountされていることを確認する
+1. テープの状態を確認する
+   1. テープを挿入する
+   1. `sudo mt -f /dev/nst0 status` でdrive status = 1577058304 と出力を確認する
+   1. tapeグループがないと読み書きできないので、各ユーザーにtapeを付与
+      `for u in $(awk -F: ' >= 1000 &&  < 60000 {print }' /etc/passwd); do usermod -aG tape "$u"; done`
+1. 実際に書き込み・読み込みをテストする
+   1. `tar -cvf /dev/st0 ./temp` で書き込んでみる
+   1. `mt -f /dev/st0 rewind`
+   1. `tar -tvf /dev/st0`
+   1. `mt -f /dev/st0 offline`
+
+
