@@ -3,7 +3,7 @@
 ## 計算機
 
 * [[WindowsPCのセットアップ|pc_setup]]
-* [[研究室サーバー|servers]]
+* [[研究室サーバー|servers]]: [[Stokey|stokey]]
 * [[京大スパコン|kudpc]]
 * [[プリンタ|printer]]
 
