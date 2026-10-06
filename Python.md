@@ -19,6 +19,8 @@ ipython  #- ipython環境に入る
 deactivate
 ```
 
+* python3-tk - matplotlib の plt.show() で画面を表示させるのに必要
+
 ## サンプルコードの実行
 
 ダウンロードして ipython で実行する。
