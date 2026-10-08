@@ -4,7 +4,7 @@
 
 * [[WindowsPCのセットアップ|pc_setup]] [[計算機環境の手引(学部生向け)|guide_student]]
 * 研究室サーバー: [[Stokey|stokey]] [[Stolen|stolen]]
-* [[京大スパコン|kudpc]]
+* [[京大スパコン|kudpc]] [[VDI|vdi]]
 * [[プリンタ|printer]]
 
 ## ソフトウェア
