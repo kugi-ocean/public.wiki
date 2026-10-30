@@ -6,6 +6,21 @@ VDI (Virtual Desktop Infrastructure, 仮想デスクトップ基盤)による仮
 トラブルシューティング
 --------
 
+### Python3 で matplotlib のimportでエラー
+
+以下の手順で、conda ではなく venv を使う。[[python]]ページを参考に、事前にvenv環境を用意しておく（その際には`conda deactivate`したうえで作業すると良い）。
+
+```bash
+conda deactivate
+. ~/venv/bin/activate
+ipython  #- ipython環境に入る
+> import matplotlib.pyplot as plt  #- import できることを確かめる
+>        #- ctrl+d で抜ける
+deactivate  #- venv環境から抜ける
+```
+
+* `conda update` は権限がない。
+
 ### VDI接続後、画面全体が黒く表示され起動しない
 
 VDIへ接続した際、サインイン後の画面全体が黒く表示され、起動しない。
