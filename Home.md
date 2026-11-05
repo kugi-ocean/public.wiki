@@ -26,6 +26,7 @@
 * [[MODIS|modis]] - 衛星AQUA搭載のMODISセンサーによるデータ
 * [[MOVE-JPN / JPN20-assim|move_jpn]] - 気象庁現業の海洋モデル・データ同化システム「MOVE-JPN」、過去再解析もあり
 * [[MRI.COM+NPZD|mricom_npzd]] - 気象研海洋モデルMRI.COM + 低次海洋生態系 NPZDモデルの実験出力
+* [[GLORYS|glorys]] - 海洋再解析データ
 
 ## モデル
 
