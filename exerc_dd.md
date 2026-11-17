@@ -31,6 +31,7 @@ wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex3/ex3_sample.f90
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex3/ex3.py
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex3/stream_func.py
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex3/section.py
 
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex4/ex4-sample.f90
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex4/ex4.py
