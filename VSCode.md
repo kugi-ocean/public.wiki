@@ -17,3 +17,12 @@ Windows で開いた VSCode から wslのディレクトリを開く方法
 
 1. VS Code に Remote SSH の拡張機能をインストールする。（Extensions→「Remote-SSH」を検索）
 2. SSH接続する (左下の「><」をクリック→「Connect to Host...」→「Add new SSH host」→ ssh sakamoto@10.226.73.122 →リモートのコンピュータは「Linux」を選ぶ）
+
+その他の設定
+--------
+
+### 入力中にポップアップする引数情報（パラメーターヒント）を消す
+
+1. 左下の歯車をクリックして設定「Seeting」を開く
+2. 検索バーに parameter hints と入力する
+3. Editor › Parameter Hints: Enabled のチェックを外します。
