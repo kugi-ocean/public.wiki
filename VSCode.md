@@ -16,7 +16,7 @@ Windows で開いた VSCode から wslのディレクトリを開く方法
 --------
 
 1. VS Code に Remote SSH の拡張機能をインストールする。（Extensions→「Remote-SSH」を検索）
-2. SSH接続する (左下の「><」をクリック→「Connect to Host...」→「Add new SSH host」→ ssh sakamoto@10.226.73.122 →リモートのコンピュータは「Linux」を選ぶ）
+2. SSH接続する (左下の「><」をクリック→「Connect to Host...」→「Add new SSH host」→ ssh [ユーザー名]@[IPアドレス] →リモートのコンピュータは「Linux」を選ぶ）
 
 その他の設定
 --------
