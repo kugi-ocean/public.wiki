@@ -19,10 +19,22 @@ wsl --install
 
 ## Debian の初期設定
 
-Windowsアプリから「Debian」を起動。ユーザー名とパスワードを適当に設定する。その後で
+Windowsアプリから「Debian」を起動。自分のユーザー名とパスワードを適当に設定する。
+インストールした直後は root のパスワードが設定されていない状況らしい。以下で設定する。
+PowerShellを起動して
+```bash
+wsl -u root
+```
+rootでログインできたら
+```bash
+passwd
+exit
+```
+rootのパスワードを設定した後でDebianにログインして
 ```bash
 sudo apt update
 sudo apt upgrade -y
+sudo apt install ssh
 sudo apt install git emacs  #- git と emacs をインストールしたいとき
 sudo apt install fonts-noto-cjk  #- emacs で日本語表記
 ```
