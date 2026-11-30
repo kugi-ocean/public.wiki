@@ -8,7 +8,12 @@ VDI (Virtual Desktop Infrastructure, 仮想デスクトップ基盤)による仮
 
 ### Python3 で matplotlib のimportでエラー
 
-以下の手順で、conda ではなく venv を使う。[[python]]ページを参考に、事前にvenv環境を用意しておく（その際には`conda deactivate`したうえで作業すると良い）。
+conda環境内のpillowというライブラリが壊れているよう。以下で修正できる。
+```bash
+pip install --user --upgrade --force-reintall pillow
+```
+
+これでダメなら、以下の手順で、conda ではなく venv を使う。[[python]]ページを参考に、事前にvenv環境を用意しておく（その際には`conda deactivate`したうえで作業すると良い）。
 
 ```bash
 conda deactivate
