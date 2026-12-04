@@ -11,7 +11,7 @@ GitHub でソースコードを共有するための準備。
 1. Debianで
 ```bash
 ssh-keygen -t ed25519 #- 何か聞かれるが全てエンターを押す
-cat .ssh/id_rsa.pub  #- 表示される文字列（公開鍵）をメモ帳などにコピーしておく
+cat .ssh/id_ed25519.pub  #- 表示される文字列（公開鍵）をメモ帳などにコピーしておく
 ```
 2. https://github.com/ にアクセス
 3. 右上のアイコンから「Settings」→「SSH and GPG keys」→「New SSH key」をクリックする
