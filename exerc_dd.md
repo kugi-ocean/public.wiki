@@ -35,4 +35,6 @@ wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc
 
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex4/ex4-sample.f90
 wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex4/ex4.py
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex4/stream_func.py
+wget https://raw.githubusercontent.com/kugi-ocean/public/refs/heads/master/exerc_dd1/ex4/section.py
 ```
