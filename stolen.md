@@ -88,7 +88,8 @@ RAIDはブラウザで管理ページ(URLは本体ディスプレイに表示)�
 1. 実際に書き込み・読み込みをテストする
    1. `tar -cvf /dev/st0 ./temp` で書き込んでみる
    1. `mt -f /dev/st0 rewind`
-   1. `tar -tvf /dev/st0`
+   1. `tar -tvf /dev/st0` ファイルリスト
+   1. `tar -xvf /dev/st0` データ展開
    1. `mt -f /dev/st0 offline`
 
 
